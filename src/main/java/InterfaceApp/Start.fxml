@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #332a2c;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="kishmereshkin.Logic">
+   <children>
+      <Label layoutX="354.0" layoutY="14.0" style="-fx-stroke: black; -fx-background-radius: 10;" text=" Гороскоп от гениев" textFill="#f7f7f7">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Button id="exit" layoutX="508.0" layoutY="362.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="77.0" style="-fx-background-color: #ebe1e3;" text="Выйти">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+      <TextField id="intputField" layoutX="147.0" layoutY="166.0" prefHeight="35.0" prefWidth="296.0" promptText="Введите свою дату рождения, например 14.7.2009">
+         <cursor>
+            <Cursor fx:constant="TEXT" />
+         </cursor></TextField>
+      <Button id="okButton" accessibleHelp="Нажмите чтобы подтвердить ввод" layoutX="397.0" layoutY="256.0" mnemonicParsing="false" onAction="#handelOk" prefHeight="26.0" prefWidth="121.0" style="-fx-background-color: #ebe1e3;" text="Подтвердить">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+      <MenuButton id="menu" layoutX="35.0" layoutY="98.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="144.0" text="Вид гороскопа">
+        <items>
+          <MenuItem id="horoscopOfBerthday" mnemonicParsing="false" text="Гороскоп по дате рождения" />
+          <MenuItem id="horoscopOfNumber" mnemonicParsing="false" text="Горсоп по цифре" />
+        </items>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </MenuButton>
+      <MenuButton id="HoroscopWhen" layoutX="35.0" layoutY="58.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="144.0" text="Сделать прогноз на">
+        <items>
+          <MenuItem id="menuYesterday" mnemonicParsing="false" onAction="#menuWhenHoroscop" text="Вчера" />
+            <MenuItem id="menuToday" mnemonicParsing="false" onAction="#menuWhenHoroscop" text="Сегодня" />
+          <MenuItem id="menuTomorow" mnemonicParsing="false" onAction="#menuWhenHoroscop" text="Завтра" />
+            <MenuItem id="menuWeek" mnemonicParsing="false" onAction="#menuWhenHoroscop" text="Неделю" />
+            <MenuItem id="menuMonth" mnemonicParsing="false" onAction="#menuWhenHoroscop" text="Месяц" />
+            <MenuItem id="menuYear" mnemonicParsing="false" text="Год" />
+        </items>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </MenuButton>
+   </children>
+</AnchorPane>

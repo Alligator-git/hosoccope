@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="162.0" prefWidth="315.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="kishmereshkin.ErrorWindowClass">
+   <children>
+      <Button id="buttonExit" fx:id="buttonExit" layoutX="242.0" layoutY="121.0" mnemonicParsing="false" onAction="#errorClose" prefHeight="26.0" prefWidth="58.0" text="ОК">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label id="textOutput" fx:id="textOutput" layoutX="18.0" layoutY="17.0" prefHeight="99.0" prefWidth="280.0" textFill="RED" />
+   </children>
+</AnchorPane>
