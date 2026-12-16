@@ -5,7 +5,7 @@ GUI-приложение, которое тянет прогноз с сайта
 ## Стек
 
 - Java 21
-- Swing (или JavaFX — что у вас)
+- JavaFX
 - Playwright (headless Chromium, ожидание загрузки)
 - JSoup (селекторы, извлечение данных)
 - Сборка: Maven (package → jpackage)
